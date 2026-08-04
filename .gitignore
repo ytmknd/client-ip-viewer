@@ -1,0 +1,6 @@
+node_modules/
+npm-debug.log*
+.DS_Store
+
+# ローカル専用の Claude Code 設定
+.claude/settings.local.json
